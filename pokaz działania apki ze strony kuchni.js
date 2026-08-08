@@ -10,8 +10,8 @@ import {
     orderBy, 
     addDoc, 
     serverTimestamp 
-} from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
-import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+} from "https://www.gstatic.com/firebasejs//firebase-firestore.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs//firebase-auth.js";
 
 // 2. ELEMENTY INTERFEJSU 
 const ordersContainer = document.querySelector('#orders-container'); 
